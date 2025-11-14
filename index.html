@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>artematic operations</h1>
+    <h2>Add Two Numbers</h2>
+
+    <input id="num1" type="number" placeholder="First number">
+    <input id="num2" type="number" placeholder="Second number">
+    <button onclick="addNumbers()">Add</button>
+
+    <h3>Result: <span id="result"></span></h3>
+
+    <script>
+        function addNumbers() {
+            let a = parseFloat(document.getElementById("num1").value);
+            let b = parseFloat(document.getElementById("num2").value);
+            document.getElementById("result").innerText = a + b;
+        }
+    </script>
+</body>
+</html>
